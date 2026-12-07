@@ -1,10 +1,11 @@
 :root {
-  --text: #3b2418;
-  --muted: #654b3c;
-  --background: #fff7eb;
-  --accent: #8a3f19;
-  --border: #e8c9a8;
-  --surface: #f7e5cf;
+  --text: #F3E7D3;
+  --muted: #D6BFA6;
+  --background: #2B1D14;
+  --accent: #E8A33D;
+  --border: #76543B;
+  --surface: #F3E7D3;
+  --rust: #B5562F;
   --max-width: 68rem;
 }
 
@@ -94,7 +95,8 @@ video {
   left: 1rem;
   top: 1rem;
   padding: 0.5rem 0.75rem;
-  background: var(--background);
+  background: var(--surface);
+  color: #2B1D14;
 }
 
 .site-title span {
@@ -108,7 +110,7 @@ nav a {
 }
 
 nav a[aria-current="page"] {
-  color: var(--text);
+  color: var(--accent);
   font-weight: 700;
   text-decoration: none;
 }
@@ -173,7 +175,7 @@ nav ul.artifact-menu {
   min-height: 70vh;
   margin: 1.5rem 0;
   border: 1px solid var(--border);
-  background: #fff;
+  background: var(--surface);
 }
 
 .eyebrow {
@@ -214,14 +216,15 @@ nav ul.artifact-menu {
   border: 2px solid var(--accent);
   border-radius: 0.25rem;
   background: var(--accent);
-  color: #fff;
+  color: #2B1D14;
   font-weight: 700;
   text-decoration: none;
 }
 
 .button:hover {
-  background: #6b2e12;
-  border-color: #6b2e12;
+  background: var(--rust);
+  border-color: var(--rust);
+  color: var(--surface);
 }
 
 .button:focus-visible,
@@ -235,10 +238,29 @@ nav ul.artifact-menu {
   text-underline-offset: 0.2em;
 }
 
+.status-tag {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 0.2rem;
+  background: var(--rust);
+  color: var(--surface);
+  font-family: ui-monospace, monospace;
+  font-weight: 700;
+}
+
+.status-pending {
+  background: var(--rust);
+  color: var(--surface);
+}
+
 .content-section,
 .work-section {
   max-width: 48rem;
-  padding: 3rem 0;
+  padding: 2rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  color: #2B1D14;
 }
 
 .content-section h2,
@@ -253,7 +275,19 @@ nav ul.artifact-menu {
 .work-section > p:not(.eyebrow) {
   max-width: 44rem;
   margin: 0;
-  color: var(--muted);
+  color: #654b3c;
+}
+
+.content-section .eyebrow {
+  color: #654b3c;
+}
+
+.content-section a {
+  color: #6b2e12;
+}
+
+.content-section a:focus-visible {
+  outline-color: #2B1D14;
 }
 
 .work-section {
@@ -262,6 +296,7 @@ nav ul.artifact-menu {
   border: 1px solid var(--border);
   border-radius: 0.5rem;
   background: var(--surface);
+  color: #2B1D14;
 }
 
 .work-note {
