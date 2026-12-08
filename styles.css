@@ -413,6 +413,24 @@ nav ul.artifact-menu {
   margin: 0;
 }
 
+.analyst-directory {
+  padding: 0;
+  list-style: none;
+}
+
+.analyst-directory li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0.75rem 0;
+}
+
+.analyst-icon {
+  flex: 0 0 3rem;
+  width: 3rem;
+  height: 3rem;
+}
+
 @media (max-width: 36rem) {
   .site-header {
     align-items: flex-start;
