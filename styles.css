@@ -450,3 +450,142 @@ nav ul.artifact-menu {
     right: 0;
   }
 }
+
+.chair-console {
+  margin: 2rem 0;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border: 1px solid var(--border);
+  background: linear-gradient(145deg, #38271b, var(--background) 68%);
+  color: var(--text);
+}
+
+.chair-console h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  line-height: 1.2;
+}
+
+.chair-intro {
+  max-width: 42rem;
+  margin: 0.75rem 0 1.5rem;
+  color: var(--muted);
+}
+
+.chair-navigation {
+  display: grid;
+  grid-template-columns: minmax(10rem, 0.8fr) minmax(0, 1.5fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+}
+
+.chair-art {
+  position: relative;
+  width: min(100%, 18rem);
+  height: 16rem;
+  margin: 0 auto;
+  perspective: 40rem;
+  filter: drop-shadow(0 1rem 0.8rem rgb(0 0 0 / 30%));
+}
+
+.chair-back {
+  position: absolute;
+  top: 1rem;
+  left: 25%;
+  width: 50%;
+  height: 9rem;
+  border: 2px solid #cf8b37;
+  border-radius: 3rem 3rem 0.75rem 0.75rem;
+  background: linear-gradient(110deg, #5b3821, #a9662c 48%, #462b1c);
+  box-shadow: inset 0.5rem 0 0 rgb(255 220 160 / 10%);
+  transform: rotateY(-12deg) skewY(-2deg);
+}
+
+.chair-seat {
+  position: absolute;
+  z-index: 2;
+  top: 8.5rem;
+  left: 14%;
+  width: 72%;
+  height: 2.25rem;
+  border: 2px solid #d59643;
+  border-radius: 0.65rem;
+  background: linear-gradient(145deg, #c47b36, #784522);
+  transform: skewX(-8deg);
+}
+
+.chair-leg {
+  position: absolute;
+  z-index: 1;
+  top: 10.5rem;
+  left: 27%;
+  width: 0.7rem;
+  height: 4.25rem;
+  border-radius: 0 0 0.2rem 0.2rem;
+  background: linear-gradient(90deg, #6f4728, #c07a35, #59351f);
+  transform: skewX(-5deg);
+}
+
+.chair-leg--right {
+  left: 68%;
+  transform: skewX(5deg);
+}
+
+.chair-leg--rear {
+  left: 77%;
+  height: 3.5rem;
+  opacity: 0.8;
+}
+
+.chair-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.chair-link {
+  display: flex;
+  min-height: 5.5rem;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--border);
+  background: rgb(43 29 20 / 75%);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.chair-link span,
+.chair-link small {
+  color: var(--muted);
+  font-family: ui-monospace, monospace;
+  font-size: 0.8rem;
+}
+
+.chair-link strong {
+  color: var(--accent);
+}
+
+.chair-link:hover {
+  border-color: var(--accent);
+  background: #49301e;
+}
+
+.chair-link:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (max-width: 36rem) {
+  .chair-navigation {
+    grid-template-columns: 1fr;
+  }
+
+  .chair-art {
+    height: 14rem;
+  }
+
+  .chair-links {
+    grid-template-columns: 1fr;
+  }
+}
