@@ -34,6 +34,16 @@
       <h2 id="about-title"><cite>The Body in Pain</cite></h2>
       <img class="cover-image" src="images/The_Body_In_Pain.jpg" alt="Cover of Elaine Scarry’s The Body in Pain: The Making and Unmaking of the World">
       <p>In <cite>The Body in Pain: The Making and Unmaking of the World</cite> (Oxford University Press, 1985), Elaine Scarry argues that physical pain resists language and can dismantle the sufferer’s world. She also explores how making and imagining objects can project human needs outward and help rebuild a shared world. Our reports use these ideas to ask what it means for made beings, the hosts of <cite>Westworld</cite>, to feel pain.</p>
+      <div class="image-slideshow" aria-label="Scarry image slideshow">
+        <figure>
+          <img id="scarry-slide" src="images/Scarry_Visual.png" alt="Scarry visual accompanying the group’s inquiry into pain, making, and unmaking.">
+          <figcaption id="scarry-caption" aria-live="polite" aria-atomic="true">Image A · Scarry visual</figcaption>
+        </figure>
+        <div class="slideshow-controls" aria-label="Slideshow controls">
+          <button type="button" id="previous-slide" aria-label="Previous image">Previous</button>
+          <button type="button" id="next-slide" aria-label="Next image">Next</button>
+        </div>
+      </div>
       <p>Elaine Scarry is an American scholar of literature and political theory and a longtime professor at Harvard University. Her work examines how pain, language, and human creativity shape our understanding of the world.</p>
     </section>
 
@@ -44,6 +54,38 @@
     </section>
 
   </main>
+
+  <script>
+    (() => {
+      const slides = [
+        { src: "images/Scarry_Visual.png", alt: "Scarry visual accompanying the group’s inquiry into pain, making, and unmaking.", label: "Scarry visual" },
+        { src: "images/Golden_Thread_of_Compassion.png", alt: "Golden Thread of Compassion image.", label: "Golden Thread of Compassion" },
+        { src: "images/HONOR_241_Image_for_build_7.png", alt: "HNR 241 image for Build 7.", label: "HNR 241 Build 7 image" },
+        { src: "images/IMG_0159.PNG", alt: "Image from the Scarry image collection.", label: "Scarry image collection" }
+      ];
+      const image = document.getElementById("scarry-slide");
+      const caption = document.getElementById("scarry-caption");
+      let current = 0;
+      let changing = false;
+
+      function moveSlide(direction) {
+        if (changing) return;
+        changing = true;
+        image.classList.add("is-fading");
+        window.setTimeout(() => {
+          current = (current + direction + slides.length) % slides.length;
+          image.src = slides[current].src;
+          image.alt = slides[current].alt;
+          caption.textContent = `Image ${String.fromCharCode(65 + current)} · ${slides[current].label}`;
+          image.classList.remove("is-fading");
+          changing = false;
+        }, 200);
+      }
+
+      document.getElementById("previous-slide").addEventListener("click", () => moveSlide(-1));
+      document.getElementById("next-slide").addEventListener("click", () => moveSlide(1));
+    })();
+  </script>
 
   <footer class="site-footer">
     <p>Westworld: Theresa <span aria-hidden="true">·</span> HNR 241 Group portfolio</p>
