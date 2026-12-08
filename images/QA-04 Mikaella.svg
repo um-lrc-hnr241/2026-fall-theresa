@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">QA-04 Mikaella</title>
+  <circle cx="32" cy="32" r="29" fill="#2B1D14" stroke="#E8A33D" stroke-width="2"/>
+  <path d="M18 48V16l14 18 14-18v32" fill="none" stroke="#B5562F" stroke-width="2"/>
+  <text x="32" y="41" fill="#F3E7D3" font-family="Georgia,serif" font-size="21" text-anchor="middle">M</text>
+</svg>
