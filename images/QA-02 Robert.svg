@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">QA-02 Robert</title>
+  <circle cx="32" cy="32" r="29" fill="#2B1D14" stroke="#E8A33D" stroke-width="2"/>
+  <path d="M12 32h40M32 12v40" fill="none" stroke="#76543B" stroke-width="1"/>
+  <circle cx="32" cy="32" r="19" fill="none" stroke="#B5562F" stroke-width="2"/>
+  <text x="32" y="39" fill="#F3E7D3" font-family="Georgia,serif" font-size="22" text-anchor="middle">R</text>
+</svg>
