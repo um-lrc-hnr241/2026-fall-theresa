@@ -158,8 +158,26 @@ nav ul.artifact-menu {
 }
 
 .hero {
+  position: relative;
   padding: 3.5rem 0 3.75rem;
   border-bottom: 1px solid var(--border);
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: clamp(4rem, 12vw, 8rem);
+  aspect-ratio: 1;
+  background: url("images/Golden_Thread_of_Compassion.png") center / contain no-repeat;
+  opacity: 0.18;
+  pointer-events: none;
+}
+
+.hero > * {
+  position: relative;
+  z-index: 1;
 }
 
 .cover-image {
@@ -260,6 +278,14 @@ nav ul.artifact-menu {
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: "✦";
+  display: inline-block;
+  margin-right: 0.5em;
+  color: var(--accent);
+  font-size: 0.9em;
 }
 
 .hero h1 {
