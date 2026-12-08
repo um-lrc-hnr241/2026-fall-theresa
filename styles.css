@@ -169,6 +169,15 @@ nav ul.artifact-menu {
   margin: 1.5rem 0;
 }
 
+.theresa-portrait {
+  display: block;
+  width: min(100%, 20rem);
+  height: auto;
+  margin: 1.5rem 0;
+  border: 1px solid var(--border);
+  border-radius: 0.25rem;
+}
+
 .document-embed {
   display: block;
   width: 100%;
