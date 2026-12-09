@@ -435,9 +435,9 @@ nav ul.artifact-menu {
 }
 
 .analyst-icon {
-  flex: 0 0 6rem;
-  width: 6rem;
-  height: 6rem;
+  flex: 0 0 8rem;
+  width: 8rem;
+  height: 8rem;
 }
 
 @media (max-width: 36rem) {
