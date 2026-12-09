@@ -650,3 +650,105 @@ nav ul.artifact-menu {
     grid-template-columns: 1fr;
   }
 }
+
+.sensory-log {
+  max-width: none;
+  margin: 2rem 0;
+}
+
+.sensory-log-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(14rem, 0.8fr);
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 2.5rem);
+  margin: 1.5rem 0;
+}
+
+.sensory-apple {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #fff;
+}
+
+.sensory-apple img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.sensory-tint {
+  position: absolute;
+  inset: 0;
+  background: var(--analyst-shade, #9E1B1E);
+  mix-blend-mode: multiply;
+  opacity: 0.42;
+  pointer-events: none;
+}
+
+.sensory-readout {
+  padding: 1.25rem;
+  border-left: 3px solid var(--rust);
+  background: rgb(255 255 255 / 35%);
+}
+
+.sensory-readout h3 {
+  margin: 0 0 0.75rem;
+}
+
+.sensory-readout p:not(.eyebrow) {
+  margin: 0.5rem 0 1rem;
+}
+
+.sensory-readout strong {
+  font-family: ui-monospace, monospace;
+}
+
+.sensory-progress-label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-family: ui-monospace, monospace;
+  font-size: 0.9rem;
+}
+
+.sensory-readout progress {
+  display: block;
+  width: 100%;
+  height: 0.65rem;
+  accent-color: var(--rust);
+}
+
+.analyst-quick-select {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.analyst-quick-select button {
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.2rem;
+  background: var(--surface);
+  color: #2B1D14;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.analyst-quick-select button[aria-pressed="true"] {
+  border-color: var(--rust);
+  background: var(--rust);
+  color: var(--surface);
+  font-weight: 700;
+}
+
+.analyst-quick-select button:focus-visible {
+  outline: 3px solid #2B1D14;
+  outline-offset: 3px;
+}
+
+@media (max-width: 36rem) {
+  .sensory-log-layout {
+    grid-template-columns: 1fr;
+  }
+}
