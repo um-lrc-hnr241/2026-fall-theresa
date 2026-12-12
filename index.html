@@ -15,6 +15,7 @@
       <ul>
         <li><a href="index.html" aria-current="page">Terminal <span>Home</span></a></li>
         <li><a href="build-2.html">Team Introduction <span>Build 2</span></a></li>
+        <li><a href="apple-schematic.html">Apple Schematic <span>Sensory Log</span></a></li>
         <li><a href="analysts.html">Analyst Files <span>Member pages</span></a></li>
         <li><a href="build-6.html">Team Conclusion <span>Build 6</span></a></li>
         <li><a href="sources.html">Source Index <span>Bibliography</span></a></li>
@@ -34,28 +35,8 @@
     <section class="content-section sensory-log" aria-labelledby="sensory-log-title">
       <p class="eyebrow">Delos Quality Assurance · Comparative exhibit</p>
       <h2 id="sensory-log-title">Delos Sensory Log</h2>
-      <p>Compare how each analyst registers the same schematic. Select an analyst to reveal their assigned shade.</p>
-      <div class="sensory-log-layout">
-        <div class="sensory-apple" id="sensory-apple" style="--analyst-shade: #C77986;">
-          <img src="images/assets_apple-schematic.png" alt="Schematic study of an apple used to compare each analyst’s perceived shade.">
-          <span class="sensory-tint" aria-hidden="true"></span>
-        </div>
-        <div class="sensory-readout" aria-live="polite" aria-atomic="true">
-          <p class="eyebrow">Active analyst</p>
-          <h3><span id="active-analyst-id">QA-01</span> · <span id="active-analyst-name">Ridhi</span></h3>
-          <p>Perceived Wavelength / Shade: <strong id="active-analyst-shade">#C77986</strong></p>
-          <label class="sensory-progress-label" for="analyst-progress"><span id="analyst-progress-text">1 / 6 Analysts</span></label>
-          <progress id="analyst-progress" max="6" value="1">1 of 6 analysts</progress>
-        </div>
-      </div>
-      <div class="analyst-quick-select" role="group" aria-label="Compare analyst shade readings">
-        <button type="button" data-analyst-id="QA-01" data-analyst-name="Ridhi" data-shade="#C77986" aria-pressed="true">QA-01 · Ridhi</button>
-        <button type="button" data-analyst-id="QA-02" data-analyst-name="Robert" data-shade="#FF2B3A" aria-pressed="false">QA-02 · Robert</button>
-        <button type="button" data-analyst-id="QA-03" data-analyst-name="Jyotsna" data-shade="#9E1B1E" aria-pressed="false">QA-03 · Jyotsna</button>
-        <button type="button" data-analyst-id="QA-04" data-analyst-name="Mikaella" data-shade="#B5562F" aria-pressed="false">QA-04 · Mikaella</button>
-        <button type="button" data-analyst-id="QA-05" data-analyst-name="Ajax" data-shade="#6B2638" aria-pressed="false">QA-05 · Ajax</button>
-        <button type="button" data-analyst-id="QA-06" data-analyst-name="Ellie" data-shade="#C8102E" aria-pressed="false">QA-06 · Ellie</button>
-      </div>
+      <p>Explore the analysts’ different shade readings in the dedicated Apple Schematic exhibit.</p>
+      <p><a class="button" href="apple-schematic.html">Open Apple Schematic</a></p>
     </section>
 
     <section class="chair-console" aria-labelledby="chair-nav-title">
@@ -150,32 +131,6 @@
       document.getElementById("next-slide").addEventListener("click", () => moveSlide(1));
     })();
   </script>
-  <script>
-    (() => {
-      const buttons = document.querySelectorAll(".analyst-quick-select button");
-      const apple = document.getElementById("sensory-apple");
-      const analystId = document.getElementById("active-analyst-id");
-      const analystName = document.getElementById("active-analyst-name");
-      const shade = document.getElementById("active-analyst-shade");
-      const progress = document.getElementById("analyst-progress");
-      const progressText = document.getElementById("analyst-progress-text");
-
-      buttons.forEach((button, index) => {
-        button.addEventListener("click", () => {
-          const position = index + 1;
-          const color = button.dataset.shade;
-          apple.style.setProperty("--analyst-shade", color);
-          analystId.textContent = button.dataset.analystId;
-          analystName.textContent = button.dataset.analystName;
-          shade.textContent = color;
-          progress.value = position;
-          progressText.textContent = `${position} / ${buttons.length} Analysts`;
-          buttons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
-        });
-      });
-    })();
-  </script>
-
   <footer class="site-footer">
     <p>Westworld: Theresa <span aria-hidden="true">·</span> HNR 241 Group portfolio</p>
   </footer>
