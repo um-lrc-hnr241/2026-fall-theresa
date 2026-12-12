@@ -681,8 +681,9 @@ nav ul.artifact-menu {
   position: absolute;
   inset: 0;
   background: var(--analyst-shade, #9E1B1E);
+  clip-path: polygon(48% 13%, 54% 7%, 61% 9%, 66% 16%, 72% 18%, 79% 26%, 83% 39%, 81% 55%, 76% 70%, 68% 83%, 58% 91%, 47% 94%, 36% 91%, 26% 84%, 18% 72%, 13% 57%, 12% 42%, 16% 29%, 23% 20%, 32% 16%, 40% 16%);
   mix-blend-mode: multiply;
-  opacity: 0.42;
+  opacity: 0.55;
   pointer-events: none;
 }
 
